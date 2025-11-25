@@ -1,0 +1,74 @@
+Constructing Model..
+epo:[1/15] itr:[0/156] step_time:0s Loss=0.41828
+validating..
+Constructing Model..
+epo:[1/15] itr:[0/156] step_time:0s Loss=0.41828
+validating..
+{'acc': 0.0001, 'mrr': 0.0001, 'map': 0.0001, 'ndcg': 0.0001}
+epo:[1/15] itr:[100/156] step_time:29s Loss=0.41322
+validating..
+{'acc': 0.0002, 'mrr': 0.0002, 'map': 0.0002, 'ndcg': 0.0002}
+epo:[2/15] itr:[44/156] step_time:35s Loss=0.40888
+validating..
+{'acc': 0.0005, 'mrr': 0.0005, 'map': 0.0005, 'ndcg': 0.0005}
+epo:[2/15] itr:[144/156] step_time:28s Loss=0.40676
+validating..
+{'acc': 0.002, 'mrr': 0.002, 'map': 0.002, 'ndcg': 0.002}
+epo:[3/15] itr:[88/156] step_time:25s Loss=0.38197
+validating..
+{'acc': 0.0019, 'mrr': 0.0019, 'map': 0.0019, 'ndcg': 0.0019}
+epo:[4/15] itr:[32/156] step_time:18s Loss=0.31356
+validating..
+{'acc': 0.0052, 'mrr': 0.0052, 'map': 0.0052, 'ndcg': 0.0052}
+epo:[4/15] itr:[132/156] step_time:29s Loss=0.27991
+validating..
+{'acc': 0.0051, 'mrr': 0.0051, 'map': 0.0051, 'ndcg': 0.0051}
+epo:[5/15] itr:[76/156] step_time:24s Loss=0.25221
+validating..
+{'acc': 0.008, 'mrr': 0.008, 'map': 0.008, 'ndcg': 0.008}
+epo:[6/15] itr:[20/156] step_time:26s Loss=0.21929
+validating..
+{'acc': 0.0069, 'mrr': 0.0069, 'map': 0.0069, 'ndcg': 0.0069}
+epo:[6/15] itr:[120/156] step_time:14s Loss=0.20867
+validating..
+{'acc': 0.0095, 'mrr': 0.0095, 'map': 0.0095, 'ndcg': 0.0095}
+epo:[7/15] itr:[64/156] step_time:11s Loss=0.19486
+validating..
+{'acc': 0.0137, 'mrr': 0.0137, 'map': 0.0137, 'ndcg': 0.0137}
+epo:[8/15] itr:[8/156] step_time:6s Loss=0.17738
+validating..
+{'acc': 0.0155, 'mrr': 0.0155, 'map': 0.0155, 'ndcg': 0.0155}
+epo:[8/15] itr:[108/156] step_time:13s Loss=0.16421
+validating..
+{'acc': 0.0163, 'mrr': 0.0163, 'map': 0.0163, 'ndcg': 0.0163}
+epo:[9/15] itr:[52/156] step_time:30s Loss=0.15240
+validating..
+{'acc': 0.0195, 'mrr': 0.0195, 'map': 0.0195, 'ndcg': 0.0195}
+epo:[9/15] itr:[152/156] step_time:33s Loss=0.14395
+validating..
+{'acc': 0.0217, 'mrr': 0.0217, 'map': 0.0217, 'ndcg': 0.0217}
+epo:[10/15] itr:[96/156] step_time:26s Loss=0.13228
+validating..
+{'acc': 0.0227, 'mrr': 0.0227, 'map': 0.0227, 'ndcg': 0.0227}
+epo:[11/15] itr:[40/156] step_time:27s Loss=0.12085
+validating..
+{'acc': 0.0285, 'mrr': 0.0285, 'map': 0.0285, 'ndcg': 0.0285}
+epo:[11/15] itr:[140/156] step_time:41s Loss=0.11605
+validating..
+{'acc': 0.0345, 'mrr': 0.0345, 'map': 0.0345, 'ndcg': 0.0345}
+epo:[12/15] itr:[84/156] step_time:40s Loss=0.10727
+validating..
+{'acc': 0.0389, 'mrr': 0.0389, 'map': 0.0389, 'ndcg': 0.0389}
+epo:[13/15] itr:[28/156] step_time:22s Loss=0.08992
+validating..
+{'acc': 0.039, 'mrr': 0.039, 'map': 0.039, 'ndcg': 0.039}
+epo:[13/15] itr:[128/156] step_time:25s Loss=0.09425
+validating..
+{'acc': 0.0464, 'mrr': 0.0464, 'map': 0.0464, 'ndcg': 0.0464}
+epo:[14/15] itr:[72/156] step_time:22s Loss=0.08667
+validating..
+{'acc': 0.0508, 'mrr': 0.0508, 'map': 0.0508, 'ndcg': 0.0508}
+epo:[15/15] itr:[16/156] step_time:24s Loss=0.08665
+validating..
+{'acc': 0.0526, 'mrr': 0.0526, 'map': 0.0526, 'ndcg': 0.0526}
+epo:[15/15] itr:[116/156] step_time:24s Loss=0.07715

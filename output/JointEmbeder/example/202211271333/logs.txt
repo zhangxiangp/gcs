@@ -1,0 +1,3 @@
+Constructing Model..
+epo:[1/15] itr:[0/156] step_time:0s Loss=0.41828
+validating..

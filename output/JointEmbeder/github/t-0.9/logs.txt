@@ -1,0 +1,261 @@
+{'dataset_name': 'CodeSearchDataset', 'train_name': 'train.name.h5', 'train_api': 'train.apiseq.h5', 'train_tokens': 'train.tokens.h5', 'train_desc': 'train.desc.h5', 'valid_name': 'test.name.h5', 'valid_api': 'test.apiseq.h5', 'valid_tokens': 'test.tokens.h5', 'valid_desc': 'test.desc.h5', 'use_codebase': 'use.rawcode.txt', 'use_names': 'use.name.h5', 'use_apis': 'use.apiseq.h5', 'use_tokens': 'use.tokens.h5', 'use_codevecs': 'use.codevecs.h5', 'name_len': 6, 'api_len': 30, 'tokens_len': 50, 'desc_len': 30, 'n_words': 10000, 'vocab_name': 'vocab.name.pkl', 'vocab_api': 'vocab.apiseq.pkl', 'vocab_tokens': 'vocab.tokens.pkl', 'vocab_desc': 'vocab.desc.pkl', 'batch_size': 128, 'chunk_size': 200000, 'nb_epoch': 100, 'learning_rate': 0.0001, 'adam_epsilon': 1e-08, 'warmup_steps': 5000, 'fp16': False, 'fp16_opt_level': 'O1', 'emb_size': 512, 'n_hidden': 512, 'lstm_dims': 1024, 'margin': 0.3986, 'sim_measure': 'cos'}
+Constructing Model..
+========1========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[0/142374] step_time:0s Loss=0.35644
+D -> epoch:[0/1] itr:[10000/142374] step_time:885s Loss=0.53810
+D -> epoch:[0/1] itr:[20000/142374] step_time:886s Loss=0.50555
+D -> epoch:[0/1] itr:[30000/142374] step_time:878s Loss=0.48929
+D -> epoch:[0/1] itr:[40000/142374] step_time:901s Loss=0.47980
+
+ Discriminator testing...
+{'recall_1': 0.1838, 'recall_5': 0.3183, 'recall_10': 0.4009, 'acc_1': 0.1136, 'acc_5': 0.2935, 'acc_10': 0.3889, 'mrr_1': 0.1136, 'mrr_5': 0.17855500000000002, 'mrr_10': 0.19129067460317462, 'map_1': 0.1136, 'map_5': 0.17855500000000002, 'map_10': 0.19129067460317462, 'ndcg_1': 0.1136, 'ndcg_5': 0.20709017624318757, 'ndcg_10': 0.23794360732885866}
+D -> epoch:[0/1] itr:[50000/142374] step_time:1039s Loss=0.47335
+D -> epoch:[0/1] itr:[60000/142374] step_time:1018s Loss=0.46865
+D -> epoch:[0/1] itr:[70000/142374] step_time:1280s Loss=0.46500
+D -> epoch:[0/1] itr:[80000/142374] step_time:1346s Loss=0.46204
+D -> epoch:[0/1] itr:[90000/142374] step_time:1483s Loss=0.45953
+
+ Discriminator testing...
+{'recall_1': 0.2735, 'recall_5': 0.4374, 'recall_10': 0.5254, 'acc_1': 0.1835, 'acc_5': 0.4108, 'acc_10': 0.5127, 'mrr_1': 0.1835, 'mrr_5': 0.2660666666666667, 'mrr_10': 0.27970595238095236, 'map_1': 0.1835, 'map_5': 0.2660666666666667, 'map_10': 0.27970595238095236, 'ndcg_1': 0.1835, 'ndcg_5': 0.30203532697979346, 'ndcg_10': 0.3350282020500884}
+D -> epoch:[0/1] itr:[100000/142374] step_time:1596s Loss=0.45737
+D -> epoch:[0/1] itr:[110000/142374] step_time:1379s Loss=0.45549
+D -> epoch:[0/1] itr:[120000/142374] step_time:1461s Loss=0.45385
+D -> epoch:[0/1] itr:[130000/142374] step_time:1375s Loss=0.45239
+D -> epoch:[0/1] itr:[140000/142374] step_time:1366s Loss=0.45108
+========2========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[5252/142374] step_time:676s Loss=0.43902
+
+ Discriminator testing...
+{'recall_1': 0.3232, 'recall_5': 0.4857, 'recall_10': 0.5706, 'acc_1': 0.2228, 'acc_5': 0.4573, 'acc_10': 0.5572, 'mrr_1': 0.2228, 'mrr_5': 0.31020166666666665, 'mrr_10': 0.3236580158730159, 'map_1': 0.2228, 'map_5': 0.31020166666666665, 'map_10': 0.3236580158730159, 'ndcg_1': 0.2228, 'ndcg_5': 0.3468900644778268, 'ndcg_10': 0.3793182039610768}
+D -> epoch:[0/1] itr:[15252/142374] step_time:1472s Loss=0.43518
+D -> epoch:[0/1] itr:[25252/142374] step_time:1253s Loss=0.43404
+D -> epoch:[0/1] itr:[35252/142374] step_time:1308s Loss=0.43342
+D -> epoch:[0/1] itr:[45252/142374] step_time:1330s Loss=0.43292
+D -> epoch:[0/1] itr:[55252/142374] step_time:1348s Loss=0.43252
+
+ Discriminator testing...
+{'recall_1': 0.3706, 'recall_5': 0.5293, 'recall_10': 0.6097, 'acc_1': 0.2615, 'acc_5': 0.5037, 'acc_10': 0.5992, 'mrr_1': 0.2615, 'mrr_5': 0.35285333333333335, 'mrr_10': 0.3657183333333333, 'map_1': 0.2615, 'map_5': 0.35285333333333335, 'map_10': 0.3657183333333333, 'ndcg_1': 0.2615, 'ndcg_5': 0.3905266418291737, 'ndcg_10': 0.4215310493365934}
+D -> epoch:[0/1] itr:[65252/142374] step_time:1532s Loss=0.43213
+D -> epoch:[0/1] itr:[75252/142374] step_time:1357s Loss=0.43176
+D -> epoch:[0/1] itr:[85252/142374] step_time:1388s Loss=0.43143
+D -> epoch:[0/1] itr:[95252/142374] step_time:1318s Loss=0.43109
+D -> epoch:[0/1] itr:[105252/142374] step_time:1348s Loss=0.43078
+
+ Discriminator testing...
+{'recall_1': 0.4059, 'recall_5': 0.5685, 'recall_10': 0.6446, 'acc_1': 0.2904, 'acc_5': 0.5426, 'acc_10': 0.6333, 'mrr_1': 0.2904, 'mrr_5': 0.3865, 'mrr_10': 0.3986745634920635, 'map_1': 0.2904, 'map_5': 0.3865, 'map_10': 0.3986745634920635, 'ndcg_1': 0.2904, 'ndcg_5': 0.4255554304246969, 'ndcg_10': 0.45495313545541277}
+D -> epoch:[0/1] itr:[115252/142374] step_time:1519s Loss=0.43048
+D -> epoch:[0/1] itr:[125252/142374] step_time:1387s Loss=0.43020
+D -> epoch:[0/1] itr:[135252/142374] step_time:1393s Loss=0.42994
+========3========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[504/142374] step_time:60s Loss=0.44213
+D -> epoch:[0/1] itr:[10504/142374] step_time:1251s Loss=0.42856
+D -> epoch:[0/1] itr:[20504/142374] step_time:1240s Loss=0.42728
+
+ Discriminator testing...
+{'recall_1': 0.4239, 'recall_5': 0.5887, 'recall_10': 0.6652, 'acc_1': 0.3102, 'acc_5': 0.5619, 'acc_10': 0.6529, 'mrr_1': 0.3102, 'mrr_5': 0.4055183333333333, 'mrr_10': 0.417865992063492, 'map_1': 0.3102, 'map_5': 0.4055183333333333, 'map_10': 0.417865992063492, 'ndcg_1': 0.3102, 'ndcg_5': 0.44459812660934933, 'ndcg_10': 0.47422898846751504}
+D -> epoch:[0/1] itr:[30504/142374] step_time:1438s Loss=0.42677
+D -> epoch:[0/1] itr:[40504/142374] step_time:1257s Loss=0.42642
+D -> epoch:[0/1] itr:[50504/142374] step_time:1300s Loss=0.42615
+D -> epoch:[0/1] itr:[60504/142374] step_time:1307s Loss=0.42596
+D -> epoch:[0/1] itr:[70504/142374] step_time:1313s Loss=0.42577
+
+ Discriminator testing...
+{'recall_1': 0.4415, 'recall_5': 0.6016, 'recall_10': 0.6745, 'acc_1': 0.3241, 'acc_5': 0.5755, 'acc_10': 0.6626, 'mrr_1': 0.3241, 'mrr_5': 0.42023166666666667, 'mrr_10': 0.43202067460317456, 'map_1': 0.3241, 'map_5': 0.42023166666666667, 'map_10': 0.43202067460317456, 'ndcg_1': 0.3241, 'ndcg_5': 0.4590862701764394, 'ndcg_10': 0.48741572674075495}
+D -> epoch:[0/1] itr:[80504/142374] step_time:1503s Loss=0.42558
+D -> epoch:[0/1] itr:[90504/142374] step_time:1321s Loss=0.42540
+D -> epoch:[0/1] itr:[100504/142374] step_time:1304s Loss=0.42523
+D -> epoch:[0/1] itr:[110504/142374] step_time:1354s Loss=0.42506
+D -> epoch:[0/1] itr:[120504/142374] step_time:1342s Loss=0.42491
+
+ Discriminator testing...
+{'recall_1': 0.4645, 'recall_5': 0.6178, 'recall_10': 0.6905, 'acc_1': 0.3435, 'acc_5': 0.595, 'acc_10': 0.6785, 'mrr_1': 0.3435, 'mrr_5': 0.44023666666666667, 'mrr_10': 0.4515197619047619, 'map_1': 0.3435, 'map_5': 0.44023666666666667, 'map_10': 0.4515197619047619, 'ndcg_1': 0.3435, 'ndcg_5': 0.4789842702876098, 'ndcg_10': 0.5061276557873507}
+D -> epoch:[0/1] itr:[130504/142374] step_time:1615s Loss=0.42477
+D -> epoch:[0/1] itr:[140504/142374] step_time:1387s Loss=0.42464
+========4========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[5756/142374] step_time:712s Loss=0.42655
+D -> epoch:[0/1] itr:[15756/142374] step_time:1246s Loss=0.42375
+D -> epoch:[0/1] itr:[25756/142374] step_time:1257s Loss=0.42318
+D -> epoch:[0/1] itr:[35756/142374] step_time:1348s Loss=0.42286
+
+ Discriminator testing...
+{'recall_1': 0.4816, 'recall_5': 0.6347, 'recall_10': 0.7018, 'acc_1': 0.359, 'acc_5': 0.61, 'acc_10': 0.6923, 'mrr_1': 0.359, 'mrr_5': 0.4560133333333333, 'mrr_10': 0.4671643253968254, 'map_1': 0.359, 'map_5': 0.4560133333333333, 'map_10': 0.4671643253968254, 'ndcg_1': 0.359, 'ndcg_5': 0.4945911695273452, 'ndcg_10': 0.5213721608699385}
+D -> epoch:[0/1] itr:[45756/142374] step_time:1445s Loss=0.42266
+D -> epoch:[0/1] itr:[55756/142374] step_time:1407s Loss=0.42246
+D -> epoch:[0/1] itr:[65756/142374] step_time:1335s Loss=0.42232
+D -> epoch:[0/1] itr:[75756/142374] step_time:1399s Loss=0.42218
+D -> epoch:[0/1] itr:[85756/142374] step_time:1327s Loss=0.42207
+
+ Discriminator testing...
+{'recall_1': 0.48, 'recall_5': 0.6377, 'recall_10': 0.7071, 'acc_1': 0.3571, 'acc_5': 0.6155, 'acc_10': 0.698, 'mrr_1': 0.3571, 'mrr_5': 0.4561033333333333, 'mrr_10': 0.46723587301587305, 'map_1': 0.3571, 'map_5': 0.4561033333333333, 'map_10': 0.46723587301587305, 'ndcg_1': 0.3571, 'ndcg_5': 0.49598964867762096, 'ndcg_10': 0.5227929048132296}
+D -> epoch:[0/1] itr:[95756/142374] step_time:1448s Loss=0.42194
+D -> epoch:[0/1] itr:[105756/142374] step_time:1349s Loss=0.42184
+D -> epoch:[0/1] itr:[115756/142374] step_time:1339s Loss=0.42173
+D -> epoch:[0/1] itr:[125756/142374] step_time:1376s Loss=0.42164
+D -> epoch:[0/1] itr:[135756/142374] step_time:1523s Loss=0.42155
+========5========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[1008/142374] step_time:124s Loss=0.43195
+
+ Discriminator testing...
+{'recall_1': 0.5049, 'recall_5': 0.6558, 'recall_10': 0.7241, 'acc_1': 0.3852, 'acc_5': 0.6347, 'acc_10': 0.7154, 'mrr_1': 0.3852, 'mrr_5': 0.48127999999999993, 'mrr_10': 0.49215718253968255, 'map_1': 0.3852, 'map_5': 0.48127999999999993, 'map_10': 0.49215718253968255, 'ndcg_1': 0.3852, 'ndcg_5': 0.5197064118356682, 'ndcg_10': 0.5459121308573495}
+D -> epoch:[0/1] itr:[11008/142374] step_time:1476s Loss=0.42223
+D -> epoch:[0/1] itr:[21008/142374] step_time:1260s Loss=0.42113
+D -> epoch:[0/1] itr:[31008/142374] step_time:1192s Loss=0.42066
+D -> epoch:[0/1] itr:[41008/142374] step_time:1262s Loss=0.42050
+D -> epoch:[0/1] itr:[51008/142374] step_time:1291s Loss=0.42035
+
+ Discriminator testing...
+{'recall_1': 0.5058, 'recall_5': 0.6621, 'recall_10': 0.7295, 'acc_1': 0.3862, 'acc_5': 0.6403, 'acc_10': 0.7187, 'mrr_1': 0.3862, 'mrr_5': 0.48343, 'mrr_10': 0.49402793650793647, 'map_1': 0.3862, 'map_5': 0.48343, 'map_10': 0.49402793650793647, 'ndcg_1': 0.3862, 'ndcg_5': 0.5226849511873096, 'ndcg_10': 0.5481733103113106}
+D -> epoch:[0/1] itr:[61008/142374] step_time:1439s Loss=0.42026
+D -> epoch:[0/1] itr:[71008/142374] step_time:1274s Loss=0.42013
+D -> epoch:[0/1] itr:[81008/142374] step_time:1230s Loss=0.42006
+D -> epoch:[0/1] itr:[91008/142374] step_time:1277s Loss=0.41997
+D -> epoch:[0/1] itr:[101008/142374] step_time:1297s Loss=0.41989
+
+ Discriminator testing...
+{'recall_1': 0.5088, 'recall_5': 0.6649, 'recall_10': 0.731, 'acc_1': 0.389, 'acc_5': 0.6431, 'acc_10': 0.7219, 'mrr_1': 0.389, 'mrr_5': 0.4864516666666666, 'mrr_10': 0.4971056349206349, 'map_1': 0.389, 'map_5': 0.4864516666666666, 'map_10': 0.4971056349206349, 'ndcg_1': 0.389, 'ndcg_5': 0.5256702607710293, 'ndcg_10': 0.5512914488170793}
+D -> epoch:[0/1] itr:[111008/142374] step_time:1593s Loss=0.41979
+D -> epoch:[0/1] itr:[121008/142374] step_time:1424s Loss=0.41972
+D -> epoch:[0/1] itr:[131008/142374] step_time:1416s Loss=0.41963
+D -> epoch:[0/1] itr:[141008/142374] step_time:1420s Loss=0.41955
+========6========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[6260/142374] step_time:771s Loss=0.42191
+D -> epoch:[0/1] itr:[16260/142374] step_time:1199s Loss=0.41980
+
+ Discriminator testing...
+{'recall_1': 0.5222, 'recall_5': 0.669, 'recall_10': 0.736, 'acc_1': 0.3995, 'acc_5': 0.6484, 'acc_10': 0.7266, 'mrr_1': 0.3995, 'mrr_5': 0.496105, 'mrr_10': 0.5065655158730159, 'map_1': 0.3995, 'map_5': 0.496105, 'map_10': 0.5065655158730159, 'ndcg_1': 0.3995, 'ndcg_5': 0.5342908337609502, 'ndcg_10': 0.5596024267780318}
+D -> epoch:[0/1] itr:[26260/142374] step_time:1429s Loss=0.41927
+D -> epoch:[0/1] itr:[36260/142374] step_time:1259s Loss=0.41905
+D -> epoch:[0/1] itr:[46260/142374] step_time:1283s Loss=0.41890
+D -> epoch:[0/1] itr:[56260/142374] step_time:1265s Loss=0.41882
+D -> epoch:[0/1] itr:[66260/142374] step_time:1301s Loss=0.41869
+
+ Discriminator testing...
+{'recall_1': 0.5309, 'recall_5': 0.6771, 'recall_10': 0.7441, 'acc_1': 0.4031, 'acc_5': 0.6549, 'acc_10': 0.7354, 'mrr_1': 0.4031, 'mrr_5': 0.5018266666666668, 'mrr_10': 0.512677380952381, 'map_1': 0.4031, 'map_5': 0.5018266666666668, 'map_10': 0.512677380952381, 'ndcg_1': 0.4031, 'ndcg_5': 0.5402614074273429, 'ndcg_10': 0.5664011796515689}
+D -> epoch:[0/1] itr:[76260/142374] step_time:1477s Loss=0.41858
+D -> epoch:[0/1] itr:[86260/142374] step_time:1413s Loss=0.41850
+D -> epoch:[0/1] itr:[96260/142374] step_time:1373s Loss=0.41844
+D -> epoch:[0/1] itr:[106260/142374] step_time:1374s Loss=0.41838
+D -> epoch:[0/1] itr:[116260/142374] step_time:1370s Loss=0.41833
+
+ Discriminator testing...
+{'recall_1': 0.5399, 'recall_5': 0.6844, 'recall_10': 0.749, 'acc_1': 0.4109, 'acc_5': 0.6628, 'acc_10': 0.7383, 'mrr_1': 0.4109, 'mrr_5': 0.5098516666666667, 'mrr_10': 0.5199826587301586, 'map_1': 0.4109, 'map_5': 0.5098516666666667, 'map_10': 0.5199826587301586, 'ndcg_1': 0.4109, 'ndcg_5': 0.5482638204731188, 'ndcg_10': 0.5727304347062665}
+D -> epoch:[0/1] itr:[126260/142374] step_time:1545s Loss=0.41828
+D -> epoch:[0/1] itr:[136260/142374] step_time:1368s Loss=0.41823
+========7========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[1512/142374] step_time:185s Loss=0.42694
+D -> epoch:[0/1] itr:[11512/142374] step_time:1227s Loss=0.41919
+D -> epoch:[0/1] itr:[21512/142374] step_time:1224s Loss=0.41826
+D -> epoch:[0/1] itr:[31512/142374] step_time:1229s Loss=0.41798
+
+ Discriminator testing...
+{'recall_1': 0.5342, 'recall_5': 0.6839, 'recall_10': 0.7456, 'acc_1': 0.4115, 'acc_5': 0.6631, 'acc_10': 0.735, 'mrr_1': 0.4115, 'mrr_5': 0.5090166666666666, 'mrr_10': 0.5186725000000001, 'map_1': 0.4115, 'map_5': 0.5090166666666666, 'map_10': 0.5186725000000001, 'ndcg_1': 0.4115, 'ndcg_5': 0.5476480863885688, 'ndcg_10': 0.5709570198778421}
+D -> epoch:[0/1] itr:[41512/142374] step_time:1444s Loss=0.41776
+D -> epoch:[0/1] itr:[51512/142374] step_time:1332s Loss=0.41762
+D -> epoch:[0/1] itr:[61512/142374] step_time:1343s Loss=0.41751
+D -> epoch:[0/1] itr:[71512/142374] step_time:1355s Loss=0.41744
+D -> epoch:[0/1] itr:[81512/142374] step_time:1343s Loss=0.41739
+
+ Discriminator testing...
+{'recall_1': 0.5439, 'recall_5': 0.6903, 'recall_10': 0.7563, 'acc_1': 0.4198, 'acc_5': 0.6677, 'acc_10': 0.7454, 'mrr_1': 0.4198, 'mrr_5': 0.516425, 'mrr_10': 0.526872619047619, 'map_1': 0.4198, 'map_5': 0.516425, 'map_10': 0.526872619047619, 'ndcg_1': 0.4198, 'ndcg_5': 0.5543692788323905, 'ndcg_10': 0.5795708125385659}
+D -> epoch:[0/1] itr:[91512/142374] step_time:1471s Loss=0.41732
+D -> epoch:[0/1] itr:[101512/142374] step_time:1350s Loss=0.41727
+D -> epoch:[0/1] itr:[111512/142374] step_time:1400s Loss=0.41722
+D -> epoch:[0/1] itr:[121512/142374] step_time:1358s Loss=0.41718
+D -> epoch:[0/1] itr:[131512/142374] step_time:1369s Loss=0.41714
+
+ Discriminator testing...
+{'recall_1': 0.5478, 'recall_5': 0.6933, 'recall_10': 0.7554, 'acc_1': 0.4241, 'acc_5': 0.6721, 'acc_10': 0.7464, 'mrr_1': 0.4241, 'mrr_5': 0.52092, 'mrr_10': 0.5309391666666666, 'map_1': 0.4241, 'map_5': 0.52092, 'map_10': 0.5309391666666666, 'ndcg_1': 0.4241, 'ndcg_5': 0.5588610895646383, 'ndcg_10': 0.5829909871799553}
+D -> epoch:[0/1] itr:[141512/142374] step_time:1599s Loss=0.41710
+========8========
+
+Training discriminator ...
+
+ Discriminator testing...
+{'recall_1': 0.5603, 'recall_5': 0.6982, 'recall_10': 0.7607, 'acc_1': 0.432, 'acc_5': 0.6793, 'acc_10': 0.7523, 'mrr_1': 0.432, 'mrr_5': 0.52952, 'mrr_10': 0.5392989285714286, 'map_1': 0.432, 'map_5': 0.52952, 'map_10': 0.5392989285714286, 'ndcg_1': 0.432, 'ndcg_5': 0.567154243000603, 'ndcg_10': 0.5907984564006126}
+D -> epoch:[0/1] itr:[6764/142374] step_time:1001s Loss=0.41983
+D -> epoch:[0/1] itr:[16764/142374] step_time:1314s Loss=0.41780
+D -> epoch:[0/1] itr:[26764/142374] step_time:1327s Loss=0.41734
+D -> epoch:[0/1] itr:[36764/142374] step_time:1349s Loss=0.41716
+D -> epoch:[0/1] itr:[46764/142374] step_time:1332s Loss=0.41702
+
+ Discriminator testing...
+{'recall_1': 0.5496, 'recall_5': 0.6947, 'recall_10': 0.7599, 'acc_1': 0.4264, 'acc_5': 0.6742, 'acc_10': 0.7513, 'mrr_1': 0.4264, 'mrr_5': 0.5229783333333333, 'mrr_10': 0.5332936507936508, 'map_1': 0.4264, 'map_5': 0.5229783333333333, 'map_10': 0.5332936507936508, 'ndcg_1': 0.4264, 'ndcg_5': 0.560918254058892, 'ndcg_10': 0.5858761427254899}
+D -> epoch:[0/1] itr:[56764/142374] step_time:1502s Loss=0.41690
+D -> epoch:[0/1] itr:[66764/142374] step_time:1334s Loss=0.41680
+D -> epoch:[0/1] itr:[76764/142374] step_time:1334s Loss=0.41673
+D -> epoch:[0/1] itr:[86764/142374] step_time:1327s Loss=0.41667
+D -> epoch:[0/1] itr:[96764/142374] step_time:1331s Loss=0.41661
+
+ Discriminator testing...
+{'recall_1': 0.5489, 'recall_5': 0.6938, 'recall_10': 0.7564, 'acc_1': 0.4258, 'acc_5': 0.6747, 'acc_10': 0.7467, 'mrr_1': 0.4258, 'mrr_5': 0.5225183333333333, 'mrr_10': 0.5322421031746032, 'map_1': 0.4258, 'map_5': 0.5225183333333333, 'map_10': 0.5322421031746032, 'ndcg_1': 0.4258, 'ndcg_5': 0.5606811349155845, 'ndcg_10': 0.5840813390529471}
+D -> epoch:[0/1] itr:[106764/142374] step_time:1547s Loss=0.41656
+D -> epoch:[0/1] itr:[116764/142374] step_time:1446s Loss=0.41652
+D -> epoch:[0/1] itr:[126764/142374] step_time:1421s Loss=0.41648
+D -> epoch:[0/1] itr:[136764/142374] step_time:1413s Loss=0.41644
+========9========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[2016/142374] step_time:262s Loss=0.42360
+D -> epoch:[0/1] itr:[12016/142374] step_time:1318s Loss=0.41756
+
+ Discriminator testing...
+{'recall_1': 0.5684, 'recall_5': 0.7058, 'recall_10': 0.763, 'acc_1': 0.4409, 'acc_5': 0.6891, 'acc_10': 0.7539, 'mrr_1': 0.4409, 'mrr_5': 0.5384916666666667, 'mrr_10': 0.5471751984126985, 'map_1': 0.4409, 'map_5': 0.5384916666666667, 'map_10': 0.5471751984126985, 'ndcg_1': 0.4409, 'ndcg_5': 0.5763195785996765, 'ndcg_10': 0.5973100889106572}
+D -> epoch:[0/1] itr:[22016/142374] step_time:1512s Loss=0.41671
+D -> epoch:[0/1] itr:[32016/142374] step_time:1364s Loss=0.41651
+D -> epoch:[0/1] itr:[42016/142374] step_time:1351s Loss=0.41636
+D -> epoch:[0/1] itr:[52016/142374] step_time:1323s Loss=0.41622
+D -> epoch:[0/1] itr:[62016/142374] step_time:1297s Loss=0.41615
+
+ Discriminator testing...
+{'recall_1': 0.5547, 'recall_5': 0.7002, 'recall_10': 0.7642, 'acc_1': 0.4285, 'acc_5': 0.6812, 'acc_10': 0.7552, 'mrr_1': 0.4285, 'mrr_5': 0.52705, 'mrr_10': 0.5370003968253968, 'map_1': 0.4285, 'map_5': 0.52705, 'map_10': 0.5370003968253968, 'ndcg_1': 0.4285, 'ndcg_5': 0.5657278936536784, 'ndcg_10': 0.5897347286205156}
+D -> epoch:[0/1] itr:[72016/142374] step_time:1549s Loss=0.41609
+D -> epoch:[0/1] itr:[82016/142374] step_time:1409s Loss=0.41603
+D -> epoch:[0/1] itr:[92016/142374] step_time:1440s Loss=0.41598
+D -> epoch:[0/1] itr:[102016/142374] step_time:1469s Loss=0.41595
+D -> epoch:[0/1] itr:[112016/142374] step_time:1447s Loss=0.41591
+
+ Discriminator testing...
+{'recall_1': 0.5676, 'recall_5': 0.7065, 'recall_10': 0.7659, 'acc_1': 0.4431, 'acc_5': 0.6869, 'acc_10': 0.758, 'mrr_1': 0.4431, 'mrr_5': 0.5389366666666667, 'mrr_10': 0.5485398412698412, 'map_1': 0.4431, 'map_5': 0.5389366666666667, 'map_10': 0.5485398412698412, 'ndcg_1': 0.4431, 'ndcg_5': 0.5761059924414118, 'ndcg_10': 0.5992139792874813}
+D -> epoch:[0/1] itr:[122016/142374] step_time:1634s Loss=0.41588
+D -> epoch:[0/1] itr:[132016/142374] step_time:1429s Loss=0.41584
+D -> epoch:[0/1] itr:[142016/142374] step_time:1405s Loss=0.41580
+========10========
+
+Training discriminator ...
+D -> epoch:[0/1] itr:[7268/142374] step_time:919s Loss=0.41809
+D -> epoch:[0/1] itr:[17268/142374] step_time:1363s Loss=0.41649
+D -> epoch:[0/1] itr:[27268/142374] step_time:1329s Loss=0.41606
+
+ Discriminator testing...
+{'recall_1': 0.5592, 'recall_5': 0.7067, 'recall_10': 0.7666, 'acc_1': 0.4349, 'acc_5': 0.6851, 'acc_10': 0.7569, 'mrr_1': 0.4349, 'mrr_5': 0.5321666666666667, 'mrr_10': 0.5419250396825397, 'map_1': 0.4349, 'map_5': 0.5321666666666667, 'map_10': 0.5419250396825397, 'ndcg_1': 0.4349, 'ndcg_5': 0.5705137502434442, 'ndcg_10': 0.593908088227804}
+D -> epoch:[0/1] itr:[37268/142374] step_time:1569s Loss=0.41589
+D -> epoch:[0/1] itr:[47268/142374] step_time:1348s Loss=0.41570
+D -> epoch:[0/1] itr:[57268/142374] step_time:1335s Loss=0.41565
+D -> epoch:[0/1] itr:[67268/142374] step_time:1368s Loss=0.41556
+D -> epoch:[0/1] itr:[77268/142374] step_time:1381s Loss=0.41548
+
+ Discriminator testing...
+{'recall_1': 0.5637, 'recall_5': 0.7075, 'recall_10': 0.7663, 'acc_1': 0.4385, 'acc_5': 0.6876, 'acc_10': 0.7578, 'mrr_1': 0.4385, 'mrr_5': 0.5357533333333333, 'mrr_10': 0.5452877380952381, 'map_1': 0.4385, 'map_5': 0.5357533333333333, 'map_10': 0.5452877380952381, 'ndcg_1': 0.4385, 'ndcg_5': 0.5738549726227571, 'ndcg_10': 0.5967233359988023}
+D -> epoch:[0/1] itr:[87268/142374] step_time:1575s Loss=0.41544
+D -> epoch:[0/1] itr:[97268/142374] step_time:1437s Loss=0.41540
+D -> epoch:[0/1] itr:[107268/142374] step_time:1473s Loss=0.41537
+D -> epoch:[0/1] itr:[117268/142374] step_time:1498s Loss=0.41535
+D -> epoch:[0/1] itr:[127268/142374] step_time:1486s Loss=0.41533
+
+ Discriminator testing...
+{'recall_1': 0.5742, 'recall_5': 0.7175, 'recall_10': 0.7777, 'acc_1': 0.4422, 'acc_5': 0.6966, 'acc_10': 0.7689, 'mrr_1': 0.4422, 'mrr_5': 0.5425916666666666, 'mrr_10': 0.5523897222222222, 'map_1': 0.4422, 'map_5': 0.5425916666666666, 'map_10': 0.5523897222222222, 'ndcg_1': 0.4422, 'ndcg_5': 0.5812926681166798, 'ndcg_10': 0.6048219874840901}
+D -> epoch:[0/1] itr:[137268/142374] step_time:1727s Loss=0.41532
